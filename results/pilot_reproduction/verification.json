@@ -1,0 +1,18 @@
+{
+  "verified_metrics": 15,
+  "max_absolute_difference": 0.0,
+  "reference_success_rate": 0.6215883879961361,
+  "seed": 13,
+  "users": 500,
+  "logs_per_condition": 100,
+  "shows_per_log": 10000,
+  "alphas": [
+    0,
+    0.5,
+    0.9
+  ],
+  "ratings_sha256": "506d64ca44484487c11dc2d9a28de5c54948213e6b96285e298afe28d6ea4e0f",
+  "python": "3.12.10",
+  "numpy": "2.1.2",
+  "elapsed_seconds": 4.68
+}

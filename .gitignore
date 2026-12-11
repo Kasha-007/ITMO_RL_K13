@@ -1,0 +1,3 @@
+# MovieLens source files are downloaded locally, not redistributed.
+/data/
+__pycache__/
